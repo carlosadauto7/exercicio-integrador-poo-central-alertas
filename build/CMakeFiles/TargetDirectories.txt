@@ -1,0 +1,3 @@
+/home/carlos/Documentos/ufpb/periodo_3/poo/exercicios_ponto/exercicio_ponto_2/build/CMakeFiles/central_alertas.dir
+/home/carlos/Documentos/ufpb/periodo_3/poo/exercicios_ponto/exercicio_ponto_2/build/CMakeFiles/edit_cache.dir
+/home/carlos/Documentos/ufpb/periodo_3/poo/exercicios_ponto/exercicio_ponto_2/build/CMakeFiles/rebuild_cache.dir
