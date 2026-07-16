@@ -8,9 +8,11 @@
 class alerta_critico final : public alerta {
 public:
     alerta_critico(std::string origem, std::string mensagem);
+    ~alerta_critico() override;
 
     std::string tipo() const override;
     std::string formatar() const override;
+    float calcular() const override;
 
 private:
     std::string mensagem_;

@@ -11,8 +11,13 @@ alerta::alerta(std::string origem, int severidade)
     }
 }
 
+alerta::~alerta() {
+    std::cout << "~alerta\n";
+}
+
 void alerta::exibir() const {
-    std::cout << "[" << tipo() << "] " << origem_ << ": " << formatar() << "\n";
+    std::cout << "[" << tipo() << "] " << origem_ << ": " << formatar()
+              << " (valor=" << calcular() << ")\n";
 }
 
 std::string alerta::origem() const {

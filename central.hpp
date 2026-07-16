@@ -16,4 +16,6 @@ private:
     std::vector<std::unique_ptr<alerta>> alertas_;
 };
 
+const alerta* maior_valor(const std::vector<std::unique_ptr<alerta>>& alertas);
+
 #endif

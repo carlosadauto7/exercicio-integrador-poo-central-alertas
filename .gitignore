@@ -1,0 +1,10 @@
+# Arquivos de documentação
+*.md
+*.pdf
+
+# Build e artefatos locais
+/build/
+*.o
+*.obj
+*.exe
+*.out
